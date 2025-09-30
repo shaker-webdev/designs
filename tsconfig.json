@@ -1,0 +1,26 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "verbatimModuleSyntax": false,
+    "paths": {
+      "@features/*": ["./src/features/*"],
+      "@assets/*": ["./src/shared/assets/*"],
+      "@redux/*": ["./src/shared/redux/*"],
+      "@designSystem/*": ["./src/shared/designSystem/*"],
+      "@components/*": ["./src/shared/components/*"],
+      "@services/*": ["./src/shared/services/*"],
+      "@shared/*": ["./src/shared/*"],
+      "@/*": ["./src/*"]
+    }
+  }
+}

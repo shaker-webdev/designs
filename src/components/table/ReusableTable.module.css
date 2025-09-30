@@ -1,0 +1,14 @@
+/* This enforces 1px solid borders on every cell */
+.customBorderedTable .ant-table-cell {
+  border: 1px solid #8f8f8f55 !important;
+}
+
+/* Optional: also apply to header cells */
+.customBorderedTable .ant-table-thead > tr > th {
+  border: 1px solid #8f8f8f55 !important;
+}
+
+/* Optional: remove border radius if any still present */
+.customBorderedTable .ant-table-container {
+  border-radius: 0 !important;
+}
